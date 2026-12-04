@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101010" />
+<meta name="description" content="SAWARIYA CAR SERVICE HUB in Sagwara offers automatic car washing, premium detailing, coatings, tyre care, accessories, spare parts, bodywork and electrical services." />
+    <meta property="og:title" content="SAWARIYA CAR SERVICE HUB | Premium Car Care & Services" />
+    <meta property="og:description" content="Automatic washing, premium detailing and complete automotive care in Sagwara. Call, WhatsApp or find us on Google Maps." />
+    <meta property="og:type" content="website" />
+    <title>SAWARIYA CAR SERVICE HUB | Premium Car Care & Services</title>
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module">
+      if (location.protocol === 'file:') {
+        document.querySelector('#app').innerHTML = `
+          <style>
+            body{margin:0;background:#f7f6f0;color:#182522;font:15px/1.7 'DM Sans',Arial,sans-serif}
+            .launch-note{max-width:680px;margin:12vh auto;padding:48px;background:#fffefa;box-shadow:0 18px 70px #17333112}
+            .launch-note .eyebrow{font-size:10px;letter-spacing:.2em;color:#89714d;font-weight:700}
+            .launch-note h1{font:600 clamp(34px,6vw,52px)/1.1 'Manrope',Arial,sans-serif;letter-spacing:-.05em;margin:18px 0}
+            .launch-note p{color:#777777}.launch-note code{display:block;background:#F3F3F3;padding:13px 15px;margin:12px 0;color:#191919;overflow-wrap:anywhere}
+            .launch-note a{color:#191919}.launch-note li{margin:8px 0}
+          </style>
+          <section class="launch-note">
+            <div class="eyebrow">SAWARIYA CAR SERVICE HUB</div>
+            <h1>This site needs a local preview server.</h1>
+            <p>You opened <code>index.html</code> directly from your files. The website uses Vite modules, which browsers do not load from a <code>file://</code> address.</p>
+            <ol>
+              <li>Install Node.js LTS if it is not already installed.</li>
+              <li>Open PowerShell in the project folder.</li>
+              <li>Run <code>npm install</code>, then <code>npm run dev</code>.</li>
+              <li>Open the local address Vite prints, usually <code>http://localhost:5173</code>.</li>
+            </ol>
+            <p>For live forms and the admin dashboard, configure the Supabase values in <code>.env</code> as described in README.md.</p>
+          </section>`;
+      } else {
+        import('/src/main.js');
+      }
+    </script>
+  </body>
+</html>

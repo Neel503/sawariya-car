@@ -1,0 +1,20 @@
+-- Owner-provided public contact and branch details.
+insert into public.business_settings(key,value) values
+  ('business_name','SAWARIYA CAR SERVICE HUB'),
+  ('contact_number','+919929937260'),
+  ('whatsapp_number','919929937260'),
+  ('address','Sagwara Banswara Road, Near Gandhi Power Station Petrol Pump, Sagwara.'),
+  ('opening_hours','8:00 AM – 8:00 PM'),
+  ('instagram_url','https://www.instagram.com/sawariyacarservicehub?avpt=dzh2dzR5d3RqcHhw')
+on conflict(key) do update set value=excluded.value;
+
+-- Refresh the original eight seeded service rows, keeping their IDs and any existing bookings intact.
+update public.services set title='AUTOMATIC CAR WASHING', subtitle='Exterior Wash & Fresh Finish', description='Fast, careful exterior cleaning with a fresh finish for your everyday drive.', image='https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=82', features='["Exterior wash","Wheel and glass clean","Quick turnaround"]', sort_order=1 where sort_order=1;
+update public.services set title='DETAILING STUDIO (Ceramic / Graphene / PPF)', subtitle='Ceramic · Graphene · PPF', description='Premium surface care with ceramic, graphene and paint protection film options.', image='https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=1000&q=82', features='["Ceramic coating","Graphene protection","Paint protection film"]', sort_order=2 where sort_order=2;
+update public.services set title='COATING & PROTECTION (Underbody, Silencer, Headlight)', subtitle='Underbody · Silencer · Headlight', description='Targeted protection and restoration for your car’s exposed and high-use surfaces.', image='https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1000&q=82', features='["Underbody coating","Silencer coating","Headlight restoration"]', sort_order=3 where sort_order=3;
+update public.services set title='TYRE & WHEEL CARE', subtitle='Tyres · Wheels · Fitting', description='Tyre and wheel services to help keep your car road-ready and looking sharp.', image='https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1000&q=82', features='["Tyre support","Wheel care","Fitting assistance"]', sort_order=4 where sort_order=4;
+update public.services set title='CAR ACCESSORIES & DECORATION', subtitle='Interior Upgrades & Details', description='Thoughtful upgrades and decorative details to make your car feel more personal.', image='https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&fit=crop&w=1000&q=82', features='["Car accessories","Interior upgrades","Decorative details"]', sort_order=5 where sort_order=5;
+update public.services set title='SPARE PARTS SHOP', subtitle='Parts & Fit Guidance', description='Automotive parts support to help you find the right fit for your vehicle.', image='https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=1000&q=82', features='["Parts assistance","Vehicle-fit guidance","Helpful service"]', sort_order=6 where sort_order=6;
+update public.services set title='DENTING & PAINTING', subtitle='Bodywork & Finish', description='Bodywork and paint care to refresh your car’s appearance with a considered finish.', image='https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1000&q=82', features='["Denting work","Paint care","Finish restoration"]', sort_order=7 where sort_order=7;
+update public.services set title='BATTERY & ELECTRICAL HUB', subtitle='Battery & Electrical Support', description='Battery and electrical support to help keep your vehicle powered and dependable.', image='https://images.unsplash.com/photo-1489824904134-891ab64532f1?auto=format&fit=crop&w=1000&q=82', features='["Battery support","Electrical checks","Helpful guidance"]', sort_order=8 where sort_order=8;
+update public.faqs set answer='From automatic washing and detailing to coatings, tyre care, accessories, spare parts, bodywork and electrical support, we are here for your car.' where question='Which services do you offer?';
